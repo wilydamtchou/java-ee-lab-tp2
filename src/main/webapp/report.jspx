@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<jsp:root xmlns:jsp="http://java.sun.com/JSP/Page"
+	xmlns:c="http://java.sun.com/jsp/jstl/core"
+	xmlns:fmt="http://java.sun.com/jsp/jstl/fmt" version="2.0">
+
+	<!-- Directives sous forme d’éléments XML -->
+	<jsp:directive.page
+		import="com.m2i.utils.Constants, java.util.HashMap, java.util.List"
+		language="java" contentType="text/html;charset=UTF-8"
+		pageEncoding="UTF-8" />
+	<jsp:output omit-xml-declaration="true" doctype-root-element="html"
+		doctype-public="-//W3C//DTD XHTML 1.0 Strict//EN"
+		doctype-system="http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd" />
+	<body>
+		<h2>Tableau de bord</h2>
+		<p>Total clients : <fmt:formatNumber value="${clients.size()}" type="number" /></p>
+		<!--<c:forEach var="kpi" items="${clients}">-->
+		<!--<p>${kpi.name}: <fmt:formatNumber value="${kpi.value}" type="currency"/></p> -->
+		<!--</c:forEach>-->
+		<br />
+		<a href="${pageContext.request.contextPath}">Page d'acceuil</a>
+	</body>
+</jsp:root>
